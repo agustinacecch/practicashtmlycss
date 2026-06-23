@@ -1,0 +1,57 @@
+div{
+    background-color: lightblue;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    flex-flow: column wrap;
+    align-items: center;
+}
+
+.padre{
+    width:100%;
+    height: auto;
+    background-color: rgb(216, 173, 230);
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+span{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    background-color: lightcoral;
+    width: 50%;
+    height: auto;
+    border-radius: 10px;
+    border-color: red;
+    border-width: 5px;
+    border-style: dotted;
+}
+
+input{
+    width: 45%;
+    height: 30px;
+}
+
+button{
+    width: 25%;
+    height: 35px;
+}
+
+form{
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 95%;
+    height: 10vh;
+    background-color: lightgreen;
+    border-color:green;
+    border-width: 3px;
+    border-style: ridge;
+}
+

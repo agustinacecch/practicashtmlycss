@@ -1,0 +1,38 @@
+p{
+    color: red;
+    font-family: sans-serif, tahoma, arial;
+    font-size: 13px;
+    font-weight: bold;
+    font-style:italic;
+    text-align:justify;
+    line-height: 1.5;
+    letter-spacing: 3px;
+    text-shadow: 1px 1px 2px fuchsia;
+}
+
+span{
+    text-decoration:line-through;
+    color:brown;
+    text-transform:uppercase;
+}
+
+a{
+    text-decoration:none;
+    text-transform:capitalize;
+}
+
+button{
+    letter-spacing: 5px;
+}
+
+h1{
+    text-align:center;
+    font-family: Bitcount Grid Double, monospace;
+}
+
+.minecraft{
+    font-family: "Minecraft", sans-serif;
+    font-style: normal;
+    color: rgb(9, 84, 9);
+    text-shadow: 0px 0px 5px rgb(48, 225, 48), 0px 0px 10px rgb(48, 225, 48), 0px 0px 15px rgb(48, 225, 48), 0px 0px 20px rgb(48, 225, 48), 0px 0px 25px rgb(48, 225, 48), 0px 0px 30px rgb(48, 225, 48);
+}
