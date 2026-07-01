@@ -1,0 +1,33 @@
+.box1{
+    width: 100px;
+    height: 100px;
+    background:rgba(122, 240, 100, 90%);
+    margin:20px;
+}
+
+.box2{
+    width: 100px;
+    height: 100px;
+    background:#dd34bb;
+    margin:20px;
+}
+
+.box3{
+    padding:50px;
+    background:hsl(255, 50%, 85%);
+    margin:20px;
+    margin-left:100px;
+    text-align:center;
+    color:hsl(255, 50%, 30%);
+    border-top: 10px solid hsl(255, 50%, 50%);
+    font-family: sans-serif;
+    font-weight:bold;
+    font-size: 40px;
+}
+
+.box4{
+    width: 100px;
+    height: 100px;
+    background:rgba(122, 240, 100, 90%);
+    margin:20px;
+}
