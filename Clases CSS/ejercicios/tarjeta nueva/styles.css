@@ -1,0 +1,54 @@
+body{
+    background-color: #fff;
+    font-family: Helvetica, Arial, sans-serif;
+    color: #fff;
+}
+
+.card{
+    background-color: rgb(227, 52, 119);
+    text-align: center;
+    width: 300px;
+    margin: auto;
+    margin-top: 20px;
+    padding:20px 10px;
+    box-shadow: 0px 0px 25px #0007;
+    border-radius:8px;
+}
+
+.yellow-card{
+    background-color: rgb(235, 208, 37);
+}
+
+.cyan-card{
+    background-color: rgb(28, 159, 179);
+}
+
+.card-title{
+    font-size: 22px;
+    margin: 0;
+    margin-top: 10px;
+    text-transform: uppercase;
+    text-shadow:0px 0px 10px rgb(0, 0, 0);
+}
+
+.card-subtitle{
+    font-size: 13px;
+    font-weight: 100;
+    letter-spacing: 2px;
+    margin:0;
+    margin-top:5px;
+    text-transform: uppercase;
+}
+
+.card-content{
+    font-size: 9px;
+    text-align: justify;
+    padding:10px;
+    padding-bottom:0;
+    margin-bottom:0;
+}
+
+.card-img{
+    width:150px;
+    margin-top: 20px;
+}

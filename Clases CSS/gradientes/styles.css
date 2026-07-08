@@ -1,0 +1,35 @@
+body{
+    background: yellow;
+}
+
+div{
+    width:200px;
+    height:200px;
+    background-color: blue;
+    margin: 20px;
+}
+
+.box1{
+    background: linear-gradient(red, green);
+}
+
+.box2{
+    background: linear-gradient(black, transparent);
+    border-radius: 10%;
+    border-bottom: 5px solid black;
+}
+
+h1{
+    color: white;
+    text-align: center;
+    font-family: sans-serif;
+    padding:50px;
+}
+
+.box3{
+    background: linear-gradient(to right, hotpink, aliceblue);
+}
+
+.box4{
+    background: radial-gradient(rgb(132, 62, 194), rgb(81, 170, 225) 30%, rgb(210, 32, 136));
+}

@@ -20,6 +20,7 @@ body{
     background-position:top;
     background-repeat:repeat-y;
     background-attachment:fixed;
+    background: url(https://m.media-amazon.com/images/M/MV5BZjRjMWFkNmMtMjZkOS00MDQwLWE2ZDYtYjU4NGNhNWE2ZGI4XkEyXkFqcGc@._V1_.jpg) / top / repeat-y / fixed / 40px / #f3a4;
     margin:0;
 }
 
